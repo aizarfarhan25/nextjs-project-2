@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=22.12.0"
   },
   "scripts": {
     "dev": "next dev",
@@ -26,7 +26,8 @@
     "tailwind-merge": "^2.6.0"
   },
   "overrides": {
-    "postcss": "$postcss"
+    "postcss": "$postcss",
+    "css-what": "^8.1.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
